@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task0.V10/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task0.V10.Lib/Tyuiu.ChekaevLA.Sprint6.Task0.V10.Lib.csproj" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task0.V10.Test/Tyuiu.ChekaevLA.Sprint6.Task0.V10.Test.csproj" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task0.V10/Tyuiu.ChekaevLA.Sprint6.Task0.V10.csproj" Id="4b0f2b6f-6c5d-4774-99ed-1c6060f89a90" />
+  </Folder>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task1.V26/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task1.V26.Lib/Tyuiu.ChekaevLA.Sprint6.Task1.V26.Lib.csproj" Id="2e671b01-9ee1-4d33-99d0-4cebf0a719ea" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task1.V26.Test/Tyuiu.ChekaevLA.Sprint6.Task1.V26.Test.csproj" Id="684a26a5-9ca3-49a7-bf25-de32bf421690" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task1.V26/Tyuiu.ChekaevLA.Sprint6.Task1.V26.csproj" Id="dcee2707-e069-4945-a34a-5365a2a32b64" />
+  </Folder>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task2.V26/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task2.V26.Lib/Tyuiu.ChekaevLA.Sprint6.Task2.V26.Lib.csproj" Id="cae1421b-9039-43a7-99d3-39a28f948da0" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task2.V26.Test/Tyuiu.ChekaevLA.Sprint6.Task2.V26.Test.csproj" Id="04b15011-c520-4290-a69b-2a77ccb445fa" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task2.V26/Tyuiu.ChekaevLA.Sprint6.Task2.V26.csproj" Id="d03ba919-60f9-44f3-aab0-c2c7ab379847" />
+  </Folder>
+</Solution>
