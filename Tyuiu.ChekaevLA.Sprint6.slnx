@@ -14,4 +14,19 @@
     <Project Path="Tyuiu.ChekaevLA.Sprint6.Task2.V26.Test/Tyuiu.ChekaevLA.Sprint6.Task2.V26.Test.csproj" Id="04b15011-c520-4290-a69b-2a77ccb445fa" />
     <Project Path="Tyuiu.ChekaevLA.Sprint6.Task2.V26/Tyuiu.ChekaevLA.Sprint6.Task2.V26.csproj" Id="d03ba919-60f9-44f3-aab0-c2c7ab379847" />
   </Folder>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task3.V17/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task3.V17.Lib/Tyuiu.ChekaevLA.Sprint6.Task3.V17.Lib.csproj" Id="3690878c-9340-4466-9bbe-54f1ad028f5f" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task3.V17.Test/Tyuiu.ChekaevLA.Sprint6.Task3.V17.Test.csproj" Id="03ff6cb6-45f3-40ff-aae1-f448589f67ce" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task3.V17/Tyuiu.ChekaevLA.Sprint6.Task3.V17.csproj" Id="d0e2107d-7fc7-49d9-ab70-80e57ffd0044" />
+  </Folder>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task4.V9/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task4.V9.Lib/Tyuiu.ChekaevLA.Sprint6.Task4.V9.Lib.csproj" Id="6a48bd7f-a19a-419c-bbcb-eaa13c910c1b" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task4.V9.Test/Tyuiu.ChekaevLA.Sprint6.Task4.V9.Test.csproj" Id="642f3ad5-9a63-4ab7-b9ad-d9bfe55d55d5" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task4.V9/Tyuiu.ChekaevLA.Sprint6.Task4.V9.csproj" Id="e9b5ecff-7123-41c1-9f01-9acfc1c1048b" />
+  </Folder>
+  <Folder Name="/Tyuiu.ChekaevLA.Sprint6.Task5.V8/">
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task5.V8.Lib/Tyuiu.ChekaevLA.Sprint6.Task5.V8.Lib.csproj" Id="adeba78a-1047-45b6-965b-0e0ae358742c" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task5.V8.Test/Tyuiu.ChekaevLA.Sprint6.Task5.V8.Test.csproj" Id="304e228d-4682-4b44-9cbd-1993847260bf" />
+    <Project Path="Tyuiu.ChekaevLA.Sprint6.Task5.V8/Tyuiu.ChekaevLA.Sprint6.Task5.V8.csproj" Id="84b6111f-b0f1-4714-82fb-0f2581de47ea" />
+  </Folder>
 </Solution>

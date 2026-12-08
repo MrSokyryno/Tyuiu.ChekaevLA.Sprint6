@@ -41,10 +41,15 @@ namespace Tyuiu.ChekaevLA.Sprint6.Task2.V26
 
         private void button1_MouseClick(object sender, MouseEventArgs e)
         {
-            MessageBox.Show("Таск 1 выполнил студент группы АСОИУб-26-1 Чекаев Лев Анатольевич", "Сообщение");
+            MessageBox.Show("Таск 2 выполнил студент группы АСОИУб-26-1 Чекаев Лев Анатольевич", "Сообщение", MessageBoxButtons.OK);
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
         {
 
         }
