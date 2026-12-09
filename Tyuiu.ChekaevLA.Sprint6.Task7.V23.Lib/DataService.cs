@@ -7,7 +7,7 @@ namespace Tyuiu.ChekaevLA.Sprint6.Task7.V23.Lib
     {
         public int[,] GetMatrix(string path)
         {
-            string fileData = File.ReadAllText(path)
+            string fileData = File.ReadAllText(path);
 
             // Убираем лишние символы переноса строки и разбиваем на строки
             fileData = fileData.Replace('\n', '\r');
