@@ -17,7 +17,7 @@ namespace Tyuiu.ChekaevLA.Sprint6.Task6.V10.Lib
             string[] words = str.Split(separators, StringSplitOptions.RemoveEmptyEntries);
 
             // Отбираем слова, содержащие букву 'w' (в любом регистре)
-            var resultWords = words.Where(word => word.IndexOf("w", StringComparison.OrdinalIgnoreCase) >= 0);
+            var resultWords = words.Where(word => word.Contains('w'));
 
             return string.Join(" ", resultWords);
         }
